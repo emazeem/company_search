@@ -9,7 +9,7 @@ Follow these steps to set this Laravel project on your machine:
 ### Installation Steps
 
 1. Clone the repository:
-   git clone https://github.com/your-username/company_search.git
+   git clone https://github.com/emazeem/company_search
    cd company_search
 
 2. **Install Composer dependencies:
