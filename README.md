@@ -1,5 +1,5 @@
 ## How to Install and Run This Project
-Follow these steps to set up and run this Laravel project on your local machine:
+Follow these steps to set this Laravel project on your machine:
 
 ### Prerequisites
 - PHP >= 8.1
